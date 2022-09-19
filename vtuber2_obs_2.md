@@ -22,6 +22,6 @@ OBSは背景が透過されたウィンドウを正しくキャプチャでき�
 ---
 + [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
 + [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
-+ [トップページに戻る](index_top.md#falhong-cha)
++ [トップページに戻る](Home)
 
 [^1]: <ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>や<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>など

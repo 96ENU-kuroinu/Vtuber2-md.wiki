@@ -18,4 +18,4 @@
 ## その他
 + [日本からGoogle・appleが生まれない理由](ai.md)
 ---
-+ [トップページに戻る](index_top.md#falhong-cha)
++ [トップページに戻る](Home)

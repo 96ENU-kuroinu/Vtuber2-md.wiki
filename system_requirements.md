@@ -26,7 +26,7 @@
 
 ---
 + [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
-+ [トップページに戻る](index_top.md#falhong-cha)
++ [トップページに戻る](Home)
 
 [^1]: Windows8.1はOBS Studioの`Windows Graphic Capture`が使用できないため、OBSでのキャプチャに制限が発生します。
 [^2]: 使用する画像データにより、およそ100[MB]～500[MB]のメモリを消費します。

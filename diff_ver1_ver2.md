@@ -16,4 +16,4 @@
 
 ---
 + [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
-+ [トップページに戻る](index_top.md#falhong-cha)
++ [トップページに戻る](Home)

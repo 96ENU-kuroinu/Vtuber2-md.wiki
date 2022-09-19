@@ -82,4 +82,4 @@
 
 ---
 + [レビュー トップページに戻る](index_review.md)
-+ [トップページに戻る](index_top.md#falhong-cha)
++ [トップページに戻る](Home)
