@@ -1,6 +1,6 @@
 ## [動作環境](動作環境)
 ## [操作・機能説明:Ver2](pdf/manual.pdf)
-## [Q&A:Ver2](index_vtuber2_qa.md)
+## [Q&A_Ver2](Q&A_Ver2)
 ## GIFアニメの中割りについて
 ## [変更履歴・予定:Ver2](pdf/log.pdf)
 ## 使用動画
