@@ -6,11 +6,11 @@
 + [対応しているファイルサイズが知りたい](QA_対応ファイル#対応しているファイルサイズが知りたい)
 
 ## OBSでのキャプチャについて
-+ [OBSでキャプチャすると画面が真っ暗になる](vtuber2_obs_1.md)
-+ [透過PNG、透過GIFをOBSでキャプチャすると透過部分が黒くなる](vtuber2_obs_2.md)
++ [OBSでキャプチャすると画面が真っ暗になる](QA_OBS#obsでキャプチャすると画面が真っ暗になる)
++ [透過PNG、透過GIFをOBSでキャプチャすると透過部分が黒くなる](QA_OBS#透過png透過gifをobsでキャプチャすると透過部分が黒くなる)
 
-+ [<ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>画像、<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>画像をOBSでキャプチャするとフチに黒い背景が表示される](vtuber2_obs_3.md)
-+ [OBSに複数の「だれでもVtuber」ウィンドウをキャプチャさせたい](vtuber2_obs_4.md)
++ [<ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>画像、<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>画像をOBSでキャプチャするとフチに黒い背景が表示される](QA_OBS#rubygbrprprtグリーンバックrtrprpruby画像rubybbrprprtブルーバックrtrprpruby画像をobsでキャプチャするとフチに黒い背景が表示される)
++ [OBSに複数の「だれでもVtuber」ウィンドウをキャプチャさせたい](QA_OBS#obsに複数のだれでもvtuberウィンドウをキャプチャさせたい)
 
 ## 音声入力について
 + [音声が認識されない](vtuber2_sound_1.md)
