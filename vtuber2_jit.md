@@ -42,7 +42,7 @@ Just-In-Time (JIT) デバッグを呼び出すための詳細については、
         + [shortcuts.csv](https://raw.githubusercontent.com/96ENU-kuroinu/Vtuber2-md/main/document/csv/shortcuts.csv)
 
 ---
-+ [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
++ [だれでもVtuber QA 目次ページに戻る](Q&A_Ver2)
 + [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 

@@ -15,7 +15,7 @@ C:\InstantV_2\saveImage
 内の画像をすべて削除してから、「だれでもVtuber」を起動してください[^1]。
 
 ---
-+ [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
++ [だれでもVtuber QA 目次ページに戻る](Q&A_Ver2)
 + [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 

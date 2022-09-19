@@ -8,7 +8,7 @@
 (Twitterで[「#だれでもVtuber」でツイート](https://twitter.com/intent/tweet?hashtags=%E3%81%A0%E3%82%8C%E3%81%A7%E3%82%82Vtuber)していただくと開発者が喜びます)
 
 ---
-+ [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
++ [だれでもVtuber QA 目次ページに戻る](Q&A_Ver2)
 + [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 

@@ -9,6 +9,6 @@
 + ​アップデートがお済みでない方は[こちら](https://96enu.booth.pm/items/2495966)から最新版のダウンロード・更新をよろしくお願い致します。
 
 ---
-+ [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
++ [だれでもVtuber QA 目次ページに戻る](Q&A_Ver2)
 + [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)

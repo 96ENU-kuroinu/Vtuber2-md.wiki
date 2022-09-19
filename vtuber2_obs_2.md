@@ -20,7 +20,7 @@ OBSは背景が透過されたウィンドウを正しくキャプチャでき�
         </div>
 
 ---
-+ [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
++ [だれでもVtuber QA 目次ページに戻る](Q&A_Ver2)
 + [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 
