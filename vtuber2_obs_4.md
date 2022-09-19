@@ -10,5 +10,5 @@
 
 ---
 + [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
-+ [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
++ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)

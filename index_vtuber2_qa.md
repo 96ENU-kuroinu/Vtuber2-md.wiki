@@ -34,5 +34,5 @@
 + [「だれでもVtuber」でメモリ不足のエラーが発生する](vtuber2_out_of_memory.md)
 
 ---
-+ [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
++ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)

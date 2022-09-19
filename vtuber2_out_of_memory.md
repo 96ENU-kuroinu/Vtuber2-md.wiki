@@ -16,7 +16,7 @@ C:\InstantV_2\saveImage
 
 ---
 + [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
-+ [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
++ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 
 [^1]: 削除後も同様の不具合が発生する場合は、[問い合わせ先](contact.md)のいずれかにその旨お伝えください。

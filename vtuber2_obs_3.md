@@ -6,7 +6,7 @@
 
 ---
 + [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
-+ [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
++ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 
 [^1]: 「[OBS キャプチャ トリミング](https://www.google.com/search?q=OBS+%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3+%E3%83%88%E3%83%AA%E3%83%9F%E3%83%B3%E3%82%B0&rlz=1C1TKQJ_jaJP1017JP1017&oq=OBS+%E3%82%AD%E3%83%A3%E3%83%97%E3%83%81%E3%83%A3+%E3%83%88%E3%83%AA%E3%83%9F%E3%83%B3%E3%82%B0&aqs=chrome..69i57.540j0j7&sourceid=chrome&ie=UTF-8)」などで検索していただくと詳しい説明記事がヒットすると思います。

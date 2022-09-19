@@ -2,5 +2,5 @@
 ​大変申し訳ございませんが、再度[こちら](https://96enu.booth.pm/items/2495966)からご購入していただく形となっております。
 ---
 + [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
-+ [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
++ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)

@@ -43,7 +43,7 @@ Just-In-Time (JIT) デバッグを呼び出すための詳細については、
 
 ---
 + [だれでもVtuber QA 目次ページに戻る](index_vtuber2_qa.md)
-+ [だれでもVtuber 目次ページに戻る](index_vtuber2.md)
++ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
 + [トップページに戻る](Home)
 
 [^1]: `名前を付けてリンク先を保存`を選択してください。
