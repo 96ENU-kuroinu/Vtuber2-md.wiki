@@ -1,11 +1,11 @@
 ## OBSでキャプチャすると画面が真っ暗になる
 1. `ソース`から`ウィンドウキャプチャ`を選択します。
     <div style="text-align:center">
-        <img src="images\vtuber2\OBS002.png">
+        <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS002.png">
     </div>
 1. `ウィンドウ`で`モーション実行画面`を選択し、`キャプチャ方法`で`Windows Graphic Capture`を選択してください。
     <div style="text-align:center">
-        <img src="images\vtuber2\OBS003.png">
+        <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS003.png">
     </div>
 
 ## 透過PNG、透過GIFをOBSでキャプチャすると透過部分が黒くなる
@@ -13,19 +13,19 @@ OBSは背景が透過されたウィンドウを正しくキャプチャでき�
 + <ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>や<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>をOBS上で透過する手順
     1. `ソース`一覧のキャプチャ項目を右クリックして`フィルタ`を選択します。
         <div style="text-align:center">
-            <img src="images\vtuber2\OBS004.png">
+            <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS004.png">
         </div>
     1. 表示されたフィルタウィンドウの`エフェクトフィルタ`に`カラーキー`または`クロマキー`を追加してください。
         <div style="text-align:center">
-            <img src="images\vtuber2\OBS005.png">
+            <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS005.png">
         </div>
     1. `カラーキー`を使用する場合は、`色キーの種類`で`カスタム色`を選択し、`キーの色`に背景色と同じ色をHTMLカラーコードで指定してください。
         <div style="text-align:center">
-            <img src="images\vtuber2\OBS006.png">
+            <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS006.png">
         </div>
     1. `滑らかさ`のトラックバーを調節することで、ジャギーの発生を抑えることができます。
         <div style="text-align:center">
-            <img src="images\vtuber2\OBS007.png">
+            <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS007.png">
         </div>
 
 ## <ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>画像、<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>画像をOBSでキャプチャするとフチに黒い背景が表示される
