@@ -1,1 +1,0 @@
-![](https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/pdf/manual.pdf)
