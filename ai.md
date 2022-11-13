@@ -90,7 +90,7 @@
 ### AIが暴走/反逆する？
 + 暴走できるほど「賢い」AIは第1次ブームの頃
 + いまのAIは弱い
-    + ユーザの支持なしには動き始められない
+    + ユーザの指示なしには起動すらしない
     + 企業のデータ準備なしには計算もおぼつかない
 
 ### 自分の絵柄が他人にマネされる？
@@ -113,7 +113,7 @@
     + 2022年06月：イラスト学習・生成サービス[mimicのTwitterアカウント](https://twitter.com/illustmimic)が開設
         + 母体はAI事業・エンタメ事業・コンサルティング事業を手がける[RADIUS5](https://www.radius5.co.jp/)
     + 2022年08日29日：[mimic](https://t.co/fhVVFJUhQM)が[生成サービスのアルファ版リリースをツイート](https://twitter.com/illustmimic/status/1564081818441109505?s=20&t=at015QTJgb-gf5UjpnHsjg)
-    + 2022年08日30日：mimicが[アルファ版の停止、作成済イラストの削除をツイート](https://twitter.com/illustmimic/status/1564558522766860288?s=20&t=at015QTJgb-gf5UjpnHsjg)
+    + 2022年08日30日：[mimic](https://t.co/fhVVFJUhQM)が[アルファ版の停止、作成済イラストの削除をツイート](https://twitter.com/illustmimic/status/1564558522766860288?s=20&t=at015QTJgb-gf5UjpnHsjg)
         > 【mimicベータ版へのご意見に対する対応と回答、及び今後について】
         この度mimicベータ版のリリースにあたり、多数のご意見を頂戴いたしました。
         皆様のご意見に対する対応と回答、及び今後について説明させていただきます。ご一読くださいますようお願い申し上げます。
@@ -153,7 +153,9 @@
     ```
     ```mermaid
     graph LR
-    ユーザB((ユーザB))
+    ユーザB(("ユーザB<br>
+            ユーザAの作品を<br>
+            どこかから入手"))
 
     作品2["作品A<br>
             ユーザAが<br>描いた"]
