@@ -7,6 +7,7 @@
 
 ## OBSでのキャプチャについて
 + [OBSでキャプチャすると画面が真っ暗になる](QA_OBS#obsでキャプチャすると画面が真っ暗になる)
++ [OBSで`Windows Graphic Capture`が選択できない・選択肢が表示されない](QA_OBS#obsでwindows-graphic-captureが選択できない・選択肢が表示されない)
 + [透過PNG、透過GIFをOBSでキャプチャすると透過部分が黒くなる](QA_OBS#透過png透過gifをobsでキャプチャすると透過部分が黒くなる)
 + [<ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>画像、<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>画像をOBSでキャプチャするとフチに黒い背景が表示される](QA_OBS#rubygbrprprtグリーンバックrtrprpruby画像rubybbrprprtブルーバックrtrprpruby画像をobsでキャプチャするとフチに黒い背景が表示される)
 + [OBSに複数の「だれでもVtuber」ウィンドウをキャプチャさせたい](QA_OBS#obsに複数のだれでもvtuberウィンドウをキャプチャさせたい)

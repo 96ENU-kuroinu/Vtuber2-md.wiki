@@ -8,6 +8,17 @@
         <img src="https://github.com/96ENU-kuroinu/Vtuber2-md/wiki/images/vtuber2/OBS003.png">
     </div>
 
+## OBSで`Windows Graphic Capture`が選択できない・選択肢が表示されない
+1. ご使用のPCが[動作環境:computer:](動作環境)の条件を満たしているか確認してください。
+1. [OBS 公式サイト](https://obsproject.com/ja/download)で、PCにインストールされているOBSが最新バージョンか確認してください。
+1. 1、2どちらも問題ない場合、OBSの初期化が必要な可能性があります。
+    + OBS設定バックアップ・初期化の手順
+        1. [こちら](https://vip-jikkyo.net/reset-obs-to-default-settings)の記事を参考に、設定のバックアップに必要なファイルのコピーを作成します。
+        1. OBSをアンインストールします。
+        1. [OBS 公式サイト](https://obsproject.com/ja/download)から最新バージョンをダウンロードし、インストールします。
+        1. [OBSでキャプチャすると画面が真っ暗になる](QA_OBS#obsでキャプチャすると画面が真っ暗になる)の手順に従って操作を進め、`Windows Graphic Capture`が選択できる・選択肢が表示されるようになっていることを確認してください。
+    + 上記手順で解決しない場合は、[問い合わせ先](問い合わせ)のいずれかにその旨お伝えください。
+
 ## 透過PNG、透過GIFをOBSでキャプチャすると透過部分が黒くなる
 OBSは背景が透過されたウィンドウを正しくキャプチャできないようです。「だれでもVtuber」をOBSと連携させたい場合は、画像背景を単色で塗りつぶしてください。
 + <ruby>GB<rp>（</rp><rt>グリーンバック</rt><rp>）</rp></ruby>や<ruby>BB<rp>（</rp><rt>ブルーバック</rt><rp>）</rp></ruby>をOBS上で透過する手順
