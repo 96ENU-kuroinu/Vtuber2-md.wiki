@@ -31,7 +31,3 @@
     + Discordの通話相手の音声
     + 録音した音声ファイル
 + [こちら](https://note.com/sukekiyo_/n/n1ebf2bc7b8bb)の記事を参考に`VB Cable`をインストールしていただくことで使用可能です。
----
-+ [だれでもVtuber QA 目次ページに戻る](Q&A_Ver2)
-+ [だれでもVtuber 目次ページに戻る](だれでもVtuber)
-+ [トップページに戻る](Home)
