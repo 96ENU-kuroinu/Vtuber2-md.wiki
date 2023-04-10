@@ -7,7 +7,7 @@
 ## [変更履歴・予定:Ver2:notebook:](pdf/log.pdf)
 クリックすると、PDFファイルがダウンロードされます。
 
-## [使用動画:movie_camera:](#使用動画)
+## [使用動画:movie_camera:](使用動画)
 ## 使用ツイート
 
 ---
