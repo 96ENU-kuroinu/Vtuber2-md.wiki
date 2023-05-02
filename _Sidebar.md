@@ -1,5 +1,5 @@
 + [[Home]]
-+ [[Q&A_Ver2]]
++ [Q&A_Ver2](Q&A_Ver2)
     + [OBS](QA_OBS)
     + [その他](QA_その他)
     + [エラー](QA_エラー)
